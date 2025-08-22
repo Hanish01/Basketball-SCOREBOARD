@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+     <h1 style="margin-bottom: 20px; text-align: center; color: rgb(0, 0, 0); text-shadow: 0px 0px 9px rgb(0, 238, 238); font-size: 40px;">
+            BASKET-BALL SCORE BOARD
+        </h1>
+    <div id="full">
+    <div id="board-names">
+        <div class="score">
+            <h1 style="margin-bottom: 20px;">
+            INDIA
+        </h1>
+        <h1 class="main-score" id="india-score">0</h1>
+
+    <div class="buttons">
+        <button onclick="plus1()">+1</button>
+        <button onclick="plus2()">+2</button>
+        <button onclick="plus3()">+3</button>
+        <button onclick="plus4()">+4</button>
+        <button onclick="plus6()">+6</button>
+    </div>
+
+        </div>
+        
+        
+         <div class="score">
+            <h1 style="margin-bottom: 20px;">
+            OTHER TEAM
+        </h1>
+        <h1 class="main-score" id="other-score">0</h1>
+
+    <div class="buttons">
+        <button onclick="plusone()">+1</button>
+        <button onclick="plustwo()">+2</button>
+        <button onclick="plusthree()">+3</button>
+        <button onclick="plusfour()">+4</button>
+        <button onclick="plussix()">+6</button>
+    </div>
+
+        </div>
+    
+
+
+    </div>
+    <div id="end">
+        <button id="end-button" onclick="endGame()">END</button>
+    </div>
+    
+     
+    </div>
+    <script src="score.js"></script>
+   
+
+</body>
+</html>
